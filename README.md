@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Kapil Daunde</h1>
+<h1 align="center">Hi , I'm Kapil Daunde</h1>
 
 <h3 align="center">
-  Java Backend Developer | Spring Boot Developer
+  Java Backend Developer | Spring Boot | Microservices | REST APIs
 </h3>
 
 <p align="center">
@@ -20,38 +20,59 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering graduate with a strong foundation in
-**Java backend and web application development**.
+I'm a Computer Science Engineering graduate with hands-on experience in
+**Java Backend Development** through internships and projects.
 
-* ☕ Strong foundation in **Core Java and Object-Oriented Programming**
-* 🚀 Experienced with **Java, Servlets, JSP, JDBC and MySQL**
-* 🏗️ Experienced in developing applications using **MVC Architecture**
-* 🔐 Familiar with **Authentication and Session Management**
-* 🗄️ Experienced in **CRUD operations and database-driven applications**
-* 🌱 Currently working as a **Java Backend Intern at Technomancer AI**
-* 📚 Currently strengthening my **Spring Boot** skills
-* 💡 Interested in building scalable and business-oriented software solutions
-* 📫 Reach me at **[kapildaunde1@gmail.com](mailto:kapildaunde1@gmail.com)**
+I specialize in building backend applications, secure REST APIs,
+authentication systems, and database-driven solutions using the Java
+ecosystem.
+
+* ☕ Strong foundation in **Java and Object-Oriented Programming**
+* 🚀 Experienced with **Spring Boot and REST API development**
+* 🔐 Experience implementing **JWT Authentication and Role-Based Authorization**
+* 🏗️ Hands-on experience with **Microservices-based applications**
+* 🗄️ Experienced with **MySQL, SQL and JDBC**
+* 🌐 Experience with **React.js** for full-stack application development
+* 🛠️ Experienced with **Postman and Swagger** for API testing and documentation
+* 📚 Strong understanding of **CRUD Operations, Collections, Exception Handling and Multithreading**
+* 🎯 Interested in building scalable and business-oriented software solutions
 
 ---
 
-## 🛠️ Technical Skills
+# 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
-### ⚙️ Backend Technologies
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Spring%20Boot-Basics-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microservices-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/JDBC-336791?style=for-the-badge&logo=java&logoColor=white" />
   <img src="https://img.shields.io/badge/Servlets-007396?style=for-the-badge&logo=java&logoColor=white" />
   <img src="https://img.shields.io/badge/JSP-007396?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/JDBC-336791?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/MVC%20Architecture-Backend-6DB33F?style=for-the-badge" />
+</p>
+
+### 🔐 Security
+
+<p>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Role--Based%20Authorization-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+</p>
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
 </p>
 
 ### 🗄️ Database
@@ -65,6 +86,8 @@ I'm a Computer Science Engineering graduate with a strong foundation in
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
   <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" />
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" />
@@ -72,7 +95,7 @@ I'm a Computer Science Engineering graduate with a strong foundation in
 
 ---
 
-## 🧠 Core Concepts
+# 🧠 Core Concepts
 
 ```text
 Object-Oriented Programming
@@ -81,52 +104,91 @@ Exception Handling
 Multithreading
 CRUD Operations
 MVC Architecture
-Authentication
-Session Management
-Database Connectivity
+REST API Development
+JWT Authentication
+Role-Based Authorization
+Microservices
+Database-driven Applications
 SQL
-Java Web Development
+JDBC
+Session Management
 ```
 
 ---
 
-# 💼 Internship Experience
+# 💼 Experience
 
-### Java Backend Development Intern
+## Java Backend Intern — Technomancer AI
 
-**Sterling Institute, Indore**
+**March 2026 – June 2026**
+
+* Developed and tested **10+ REST APIs** using Spring Boot and MySQL for user and task management modules.
+* Implemented **JWT-based authentication** and **role-based authorization** in microservice-based applications.
+
+---
+
+## Java Backend Intern — Sterling Institute, Indore
 
 **May 2025 – August 2025**
 
-* Assisted in backend development tasks including debugging, testing and database operations.
-* Worked on authentication flow and CRUD functionality.
-* Gained practical experience with MVC-based web application development.
-
-### Java Backend Intern
-
-**Technomancer AI**
-
-Currently working as a Java Backend Intern and strengthening practical knowledge of **Spring Boot and backend application development**.
+* Developed backend modules using **Java, JSP, Servlets, JDBC and MySQL**.
+* Worked on **authentication, session management and CRUD operations**.
+* Developed applications following **MVC architecture**.
 
 ---
 
 # 🚀 Featured Projects
 
+## 🔹 Task Tracker — Enterprise Project Management Platform
+
+A Jira-like project management application designed using **Spring Boot microservices, React.js and MySQL**.
+
+### Key Features
+
+* Project management
+* Task management
+* Team management
+* User management
+* Secure REST APIs
+* JWT-based authentication
+* Role-based authorization
+* Multiple organizational hierarchies
+* Cloudinary cloud storage
+* Database-driven modules
+* Scalable backend services
+
+### Tech Stack
+
+```text
+Java
+Spring Boot
+Microservices
+REST APIs
+React.js
+MySQL
+JWT
+Role-Based Authorization
+Cloudinary
+```
+
+---
+
 ## 🔹 TechBlog — Web Application
 
-A Java-based technology blogging platform developed using **Servlets, JSP, JDBC and MySQL** following MVC architecture.
+A Java-based backend web application developed using **Java Servlets, JSP, JDBC and MySQL**, following MVC architecture.
 
 ### Key Features
 
 * User authentication
 * Session management
-* Create, update and delete posts
+* CRUD operations
 * Category-wise post listing
 * Image support
 * Code snippet support
-* Database integration
-* Dynamic interactions
+* Responsive UI
+* Likes and dynamic interactions
 * Profile updating
+* Frontend-backend integration
 
 ### Tech Stack
 
@@ -139,7 +201,6 @@ MySQL
 MVC Architecture
 Bootstrap
 jQuery
-Apache Tomcat
 ```
 
 🔗 **Repository:**
@@ -147,113 +208,57 @@ https://github.com/kapildaunde/tachblog
 
 ---
 
-## 🔹 Job Portal — Web Application
+# 📚 What I'm Currently Improving
 
-A web-based job portal that enables users to register, log in, view available jobs and apply for positions.
-
-### Key Features
-
-* User registration
-* User login
-* Session management
-* Job browsing
-* Job application
-* CRUD operations
-* MySQL database integration
-
-### Tech Stack
-
-```text
-Java
-Servlets
-JSP
-JDBC
-MySQL
-MVC Architecture
-Apache Tomcat
-```
-
-🔗 **GitHub:**
-https://github.com/kapildaunde
-
----
-
-## 🔹 Hotel Management System — Desktop Application
-
-A Java Swing-based desktop application developed for hotel room booking and employee management.
-
-### Key Features
-
-* Room booking
-* Room allocation
-* Occupancy tracking
-* Employee management
-* MySQL database integration
-* Centralized JDBC connectivity
-* Interactive GUI
-
-### Tech Stack
-
-```text
-Java Swing
-Java
-JDBC
-MySQL
-```
-
-🔗 **GitHub:**
-https://github.com/kapildaunde
-
----
-
-# 📚 Currently Learning
-
-### Spring Boot
-
-Currently focusing on strengthening my Spring Boot skills and improving my backend development capabilities.
+I'm continuously strengthening my skills in **Java Backend and Full-Stack Development**.
 
 ```text
 Core Java
-     ↓
-Servlets / JSP / JDBC
-     ↓
-MVC Architecture
-     ↓
+    ↓
 Spring Boot
-     ↓
+    ↓
 REST APIs
-     ↓
-Database-driven Applications
+    ↓
+JWT Authentication
+    ↓
+Microservices
+    ↓
+MySQL
+    ↓
+React.js
+    ↓
+Full-Stack Applications
 ```
 
 ---
 
 # 🎓 Education
 
-### B.Tech — Computer Science Engineering
+## B.Tech — Computer Science Engineering
 
 **Medi-Caps University, Indore**
 
 **August 2022 – May 2026**
 
-**CGPA: 7.99 / 10**
+**CGPA: 8.14 / 10**
 
 ---
 
 # 📜 Certifications
 
-* 🏅 **NPTEL — Software Conceptual Design**
+### 🏅 NPTEL — Software Conceptual Design
 
-  * IIT Bombay
-  * Score: **77**
+**IIT Bombay**
 
-* 🏅 **Programming Foundations with HTML & CSS**
+Score: **77**
 
-  * Duke University — Coursera
+### 🏅 Programming Foundations with HTML & CSS
 
-* 🏅 **Advanced Java Training**
+**Duke University — Coursera**
 
-  * Universal Informatics
+### 🏅 Advanced Java Training
+
+**Universal Informatics**
 
 ---
 
@@ -264,12 +269,10 @@ Database-driven Applications
     height="170"
     src="https://github-readme-stats.vercel.app/api?username=kapildaunde&show_icons=true&theme=default&hide_border=true"
   />
-
-<img
- height="170"
- src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapildaunde&layout=compact&hide_border=true"
-/>
-
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapildaunde&layout=compact&hide_border=true"
+  />
 </p>
 
 <p align="center">
@@ -282,15 +285,24 @@ Database-driven Applications
 
 # 🎯 Career Focus
 
-I'm currently looking for opportunities as a:
+I'm looking for opportunities as a:
 
 <p align="center">
 
-`Java Developer` • `Java Backend Developer` • `Spring Boot Developer` • `Software Engineer`
+**Java Developer** • **Java Backend Developer** • **Spring Boot Developer** • **Backend Developer** • **Software Engineer**
 
 </p>
 
-I'm interested in developing **backend applications, REST APIs, database-driven systems and scalable software solutions**.
+I'm particularly interested in developing:
+
+```text
+Scalable Backend Applications
+REST APIs
+Microservices
+Authentication & Authorization Systems
+Database-driven Applications
+Full-Stack Applications
+```
 
 ---
 
@@ -315,5 +327,5 @@ I'm interested in developing **backend applications, REST APIs, database-driven 
 ---
 
 <p align="center">
-  <i>Building reliable backend applications with Java 🚀</i>
+  <i>Building scalable backend applications with Java and Spring Boot 🚀</i>
 </p>
